@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local application data
+backend/*.json
+backend/data/
+backend/uploaded_docs/
+backend/chroma_db/
+*.sqlite
+*.sqlite3
+
+# Nested repositories unrelated to this workspace
+internal_chatbot/
+internal_system_chatbot/
